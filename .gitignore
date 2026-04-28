@@ -1,0 +1,11 @@
+# Java/Eclipse ignore
+.settings/
+.classpath
+.project
+bin/
+*.class
+*.jar
+*.war
+*.ear
+.metadata/
+.recommenders/
